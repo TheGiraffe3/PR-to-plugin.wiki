@@ -5,8 +5,9 @@ Take the pull request number (the number at the end of the URL; for example, if 
 Put the pull request number in the field that asks for the pull request number, and click the "Create" button.<br>
 After a minute or so (more if the pull request is large) the issue will be automatically closed. You can download the plugin file on the [releases page](https://github.com/TheGiraffe3/PR-to-plugin/releases/tag/latest).
 
-_If you are unfamiliar with installing plugins, read this section._<br>
-Install the plugin in your plugins folder. To find this, go to the plugins menu in your preferences and click the "Open Plugins" button. Download the .zip file and move it into the plugins folder (if you do not have a version of Endless Sky more recent then 0.10.15, you may need to unzip it first).<br>
+_If you are unfamiliar with installing plugins, read this section. It assumes you are on the latest stable release of Endless Sky._<br>
+Install the plugin in your plugins folder. To find this, go to the plugins menu in your preferences and click the "Open Plugins" button.<br>
+Download the .zip file (in the format `PR-<your-number>`) with the plugin you want and move it into the plugins folder.<br>
 Launch the game, and the content should be available to playtest.<br>
 
-Note: you may get warnings about duplicate mission definitions. The script that currently parses the pull requests copies the whole contents of any file that has been changed.
+You may get warnings about duplicate mission definitions. The script that parses the pull requests copies the whole contents of any file that has been changed.
