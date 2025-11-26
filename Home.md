@@ -4,6 +4,7 @@ To use this tool, first find a pull request with the "content" label on the [mai
 Take the pull request number (the number at the end of the URL; for example, if you want the Avgi PR your number would be 9172) and make sure that a plugin with that number does not already exist on the [releases page](https://github.com/TheGiraffe3/PR-to-plugin/releases/tag/latest). If it does not, [create a new issue on this repository](https://github.com/TheGiraffe3/PR-to-plugin/issues/new?template=PluginRequest.yml).<br>
 Put the pull request number in the field that asks for the pull request number, and click the "Create" button.<br>
 After a minute or so (more if the pull request is large) the issue will be automatically closed. You can download the plugin file on the [releases page](https://github.com/TheGiraffe3/PR-to-plugin/releases/tag/latest).
+If you wish to update a plugin that you generated, reopen the issue. The script should update the plugin to the latest version of the PR.
 
 _If you are unfamiliar with installing plugins, read this section. It assumes you are on the latest stable release of Endless Sky._<br>
 Install the plugin in your plugins folder. To find this, go to the plugins menu in your preferences and click the "Open Plugins" button.<br>
